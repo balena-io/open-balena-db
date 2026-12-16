@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update postgres:18 Docker digest to 768da55
+      hash: 7579999783e71daf6f05370621623fcc9aee42b9
+      body: |
+        Update postgres
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 8.0.45
+  title: ""
+  date: 2026-12-16T05:02:50.888Z
+- commits:
     - subject: Update postgres:18 Docker digest to 4ef4dbc
       hash: 10da471a1cbb3b8fa5e1eb53f2c5180f2e182760
       body: |
